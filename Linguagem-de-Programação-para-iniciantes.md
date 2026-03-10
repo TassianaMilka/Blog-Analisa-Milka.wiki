@@ -9,5 +9,6 @@ Na verdade isso tudo depende dos seus gostos e aprendizagem tenho recordação d
 * Python;
 * C++;
 * Portugal;
-* C#.
+* C#;
+* JavaScript.
 
