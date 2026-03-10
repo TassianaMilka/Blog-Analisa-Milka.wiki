@@ -3,4 +3,4 @@
 
 Quando pensamos em linguagem de programação ainda iniciante pensa o deve fazer?
 
-Na verdade isso tudo depende do seus gostos
+Na verdade isso tudo depende do seus gostos e aprendizagem tenho recordação de mim quando pensei e comecei pelo simples script html em um ano totalmente que poucos profissionais continha no Brasil na área de tecnologia no desenvolvimento de front end pelo passar do tempo fui percebendo meu caminho de escolhas e na sequência.
