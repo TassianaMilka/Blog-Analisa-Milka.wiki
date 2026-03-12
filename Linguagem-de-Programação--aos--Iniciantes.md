@@ -1,4 +1,4 @@
-# Linguagens de Programações para iniciantes
+# Linguagens de Programações para Iniciantes
 
 
 Quando pensamos em linguagem de programação ainda iniciante pensa o  que deve fazer?
