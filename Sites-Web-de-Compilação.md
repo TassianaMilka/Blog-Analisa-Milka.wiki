@@ -13,3 +13,6 @@ Isso é algo que todo mundo já passou no começo de estudo recordo de mim ainda
 * Programiz;
 * myCompiler.
 
+
+
+* Até em bloco de nota consegue aprender e programar códigos...
