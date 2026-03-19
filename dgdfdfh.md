@@ -19,9 +19,9 @@ Aquele momento que passei quando nem entendia e comecei a estudar precisei criar
 * Vetores;
 * Matriz;
 * Funções;
-
 * Estrutura de dado;
 * Orientação a objeto;
+* APIs;
 * Frameworks.
 
 
