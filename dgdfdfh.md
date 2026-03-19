@@ -6,7 +6,7 @@ Aquele momento que passei quando nem entendia e comecei a estudar precisei criar
 ## Back end
 
 * Imprimir;
-*Operadores de (+.-,/,*);
+* Operadores de (+.-,/,*);
 * Decimais,valores  e entre outros(int,float e booleano depende da linguagem que algumas mudam alguns itens);
 * Char(Depende da linguagem de programação não existe char);
 * String;
