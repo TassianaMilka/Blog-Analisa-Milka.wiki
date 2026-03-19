@@ -14,9 +14,9 @@ Aquele momento que passei quando nem entendia e comecei a estudar precisei criar
 * Estrutura de condição/validação;
 * Estrutura de repetição/loop(for,while,do while e entre outros depende da linguagem de programação);
 * Swith case;
+* Array;
 * Vetores;
 * Matriz;
-* Array;
 * Estrutura de dado;
 * Orientação a objeto;
 * Frameworks.
