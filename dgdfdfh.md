@@ -29,7 +29,7 @@ Aquele momento que passei quando nem entendia e comecei a estudar precisei criar
 
 * Compreender sobre partes principais de html(cabeçalho,título,texto,link,button,imagem,áudio,vídeo,card,textbox e entre outros);
 * Compreender sobre partes principais de css(cor de fundo da página,cor nas letras,tamanho da fonte,nome da fonte,centralizar,tamanho,posição,largura e entre outros);
-*JavaScript(Principais fundamentos descrito de back end como operadores,loop,funções,array,vetores,matriz,string e APIs);
+*JavaScript(Principais fundamentos descrito de back end como operadores,loop,funções,array,vetores,matriz,string,APIs e entre outros);
 * Bibliotecas;
 * Frameworks;
 * Avanço de conhecimento em outras linguagens que interligam com front end.
@@ -38,4 +38,4 @@ Aquele momento que passei quando nem entendia e comecei a estudar precisei criar
 ## Extra
 
 
-
+Banco de dados 
