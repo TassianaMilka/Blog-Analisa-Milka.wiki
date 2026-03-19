@@ -1,0 +1,26 @@
+
+Compreendemos os primeiros passos e pensa que conteúdos eu estudo do começo em back end e front end,ou seja,uma sequência?
+
+Aquele momento que passei quando nem entendia e comecei a estudar precisei criar uma forma de sequência como do básico ao avançado deste back end e front end conforme a seguir:
+
+## Back end
+
+* Imprimir;
+*Operadores de (+.-,/,*);
+* Decimais,valores  e entre outros(int,float e booleano depende da linguagem que algumas mudam alguns itens);
+* Char(Depende da linguagem de programação não existe char);
+* String;
+* Operadores lógicos;
+* Estrutura de condição/validação;
+* Estrutura de repetição/loop(for,while,do while e entre outros depende da linguagem de programação);
+* Swith case;
+* Vetores;
+* Matriz;
+* Array;
+* Estrutura de dado;
+* Orientação a objeto;
+* Frameworks.
+
+
+## Front end
+
