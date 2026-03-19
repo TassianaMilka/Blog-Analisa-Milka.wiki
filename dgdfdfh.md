@@ -8,7 +8,7 @@ Aquele momento que passei quando nem entendia e comecei a estudar precisei criar
 * Imprimir;
 * Operadores de (+.-,/,*);
 * Decimais,valores  e entre outros(int,float e booleano depende da linguagem que algumas mudam alguns itens);
-* Biblotecas(depende da linguagem que está estudando e já digo não vai conseguir gravar todas dessa forma conheça);
+* Biblotecas(depende da linguagem que está estudando e já digo não vai conseguir gravar todas dessa forma conheça que não é todo projeto que utiliza);
 * Char(Depende da linguagem de programação não existe char);
 * String;
 * Operadores lógicos;
