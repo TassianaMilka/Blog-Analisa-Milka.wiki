@@ -1,4 +1,6 @@
 
+# Sequência de Aprendizagem
+
 Compreendemos os primeiros passos e pensa que conteúdos eu estudo do começo em back end e front end,ou seja,uma sequência?
 
 Aquele momento que passei quando nem entendia e comecei a estudar precisei criar uma forma de sequência como do básico ao avançado deste back end e front end conforme a seguir:
@@ -34,8 +36,3 @@ Aquele momento que passei quando nem entendia e comecei a estudar precisei criar
 * Frameworks;
 * Avanço de conhecimento em outras linguagens que interligam com front end.
 
-
-## Extra
-
-
-Banco de dados
