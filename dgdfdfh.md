@@ -27,3 +27,5 @@ Aquele momento que passei quando nem entendia e comecei a estudar precisei criar
 
 ## Front end
 
+* Compreender sobre partes principais de html(cabeçalho,título,texto,link,button,imagem,áudio,vídeo,card,textbox e entre outros);
+* 
