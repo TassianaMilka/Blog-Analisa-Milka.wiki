@@ -9,8 +9,8 @@ Recordo de mim ainda muito nova e sempre apaixonada em estudar pensava o mercado
 
 ## Disciplinas
 
-* Matemática Discreta;
-* Matemática Computacional;
+* Matemática discreta;
+* Matemática computacional;
 * Estatística e probabilidade;
 * Algébrica.
 
