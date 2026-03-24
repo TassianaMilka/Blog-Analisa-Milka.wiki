@@ -5,7 +5,7 @@
 Já pensou em dizer para alguém que irar realizar graduação em tecnologia e falar,mas contém matemática e pensar é mesmo o que faço?
 
 
-Recordo de mim ainda muito nova e sempre apaixonada em estudar pensava o mercado na interligação de tecnologia com outras áreas como matemática. Já descrevo não é bem dessa forma,pois depende o curso que escolhe algum contém pouco ou outro mais é conforme  a grade da faculdade para saber e  sobre principais disciplinas acompanha a leitura abaixo:
+Recordo de mim ainda muito nova e sempre apaixonada em estudar pensava o mercado na interligação de tecnologia com outras áreas como matemática. Já descrevo não é bem dessa forma,pois depende o curso que escolhe alguém contém pouco ou outro mais é conforme  a grade da faculdade para saber e  sobre principais disciplinas acompanha a leitura abaixo:
 
 ## Disciplinas
 
