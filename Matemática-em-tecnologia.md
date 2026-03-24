@@ -22,7 +22,7 @@ Agora se querer mais é recomendado realizar matemática ou economia que contém
 
 ## Extra
 
-Depende do curso que escolher em tecnologia pode encontrar disciplinas como criptografia que são cálculos um pouco diferente que está acostumado são letras e número como exemplo básico:
+Depende do curso que escolher em tecnologia pode encontrar disciplinas como criptografia que são cálculos um pouco diferente que está acostumado são letras e números como exemplo básico:
 
 Se A + B.Qual é o resultado?
 
