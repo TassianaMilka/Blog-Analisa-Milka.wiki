@@ -13,7 +13,7 @@ Recordo de mim mais nova sempre apaixonada em estudar com muita dedicação pens
 
  ## Observação
 
-Computação quântica é um estudo que está aprimorando pelo fato estou referindo aos hardwares e qubits que não bits ou até mais.
+Computação quântica é um estudo que está aprimorando pelo fato estou referindo aos hardwares e qubits que não são bits ou até mais.
 
 
 
